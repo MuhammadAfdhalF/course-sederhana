@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.rich-content ul,
+.ck-content ul {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+    padding-left: 1rem;
+}
+
+.rich-content ol,
+.ck-content ol {
+    list-style-type: decimal;
+    margin-left: 1.5rem;
+    padding-left: 1rem;
+}
+
+.rich-content li,
+.ck-content li {
+    margin-bottom: 0.5rem;
+}
+
+.rich-content h1,
+.rich-content h2,
+.rich-content h3,
+.rich-content h4,
+.ck-content h1,
+.ck-content h2,
+.ck-content h3,
+.ck-content h4 {
+    font-weight: 700;
+    margin-top: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.rich-content p,
+.ck-content p {
+    margin-bottom: 1rem;
+}
+
+.ck-editor__editable {
+    min-height: 250px;
+}
